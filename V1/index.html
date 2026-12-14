@@ -87,9 +87,7 @@ img{max-width:100%;display:block}
 .aud{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:24px;margin-top:56px}
 .acard{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:600px;border-radius:24px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;background:var(--navy);box-shadow:0 30px 60px -40px rgba(11,22,40,.6);transition:box-shadow .3s}
 .acard .pic{position:absolute;inset:0;z-index:-2}
-.acard .pic img{width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.1);transition:opacity 3.6s cubic-bezier(.4,0,.2,1) .5s,transform 5s cubic-bezier(.2,.7,.2,1) .5s}
-.acard.show .pic img{opacity:1;transform:scale(1)}
-.acard.show:hover .pic img{transform:scale(1.04);transition:transform 1s}
+.acard .pic img{width:100%;height:100%;object-fit:cover}
 .acard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,22,40,0) 0%,rgba(11,22,40,.15) 30%,rgba(11,22,40,.82) 58%,rgba(11,22,40,.97) 100%)}
 .acard.cand::before{background:linear-gradient(180deg,rgba(6,48,46,0) 0%,rgba(6,48,46,.15) 30%,rgba(6,48,46,.84) 58%,rgba(6,48,46,.97) 100%)}
 .acard .tag{position:absolute;left:24px;top:24px;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:8px;background:rgba(255,255,255,.95);color:var(--ink);font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
@@ -502,7 +500,7 @@ footer .wm b{color:#fff}footer .wm i{color:var(--teal-l)}
 /* reveal */
 .reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.acard .pic img{opacity:1;transform:none;transition:none}.reveal{opacity:1;transform:none;transition:none}.mq-track{animation:none}.fc{animation:none}}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.mq-track{animation:none}.fc{animation:none}}
 
 @media (max-width:1080px){.float-cards{display:none}}
 @media (max-width:1200px){
@@ -574,7 +572,7 @@ footer .wm b{color:#fff}footer .wm i{color:var(--teal-l)}
       <h2 class="h2">Wonach suchen Sie?</h2>
     </div>
     <div class="aud">
-      <a class="acard reveal" href="#companies">
+      <a class="acard" href="#companies">
         <div class="pic"><img data-img="companies" alt="" style="object-position:55% 35%"></div><span class="tag"><svg aria-hidden="true" focusable="false" class="lucide lucide-building-2" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></svg> Für Unternehmen</span>
         <div class="in">
           <h3>Offene Stellen besetzen – mit Menschen, die bleiben.</h3>
@@ -586,8 +584,8 @@ footer .wm b{color:#fff}footer .wm i{color:var(--teal-l)}
           <span class="go">Fachkräfte finden <span><svg aria-hidden="true" focusable="false" class="lucide lucide-arrow-right" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg></span></span>
         </div>
       </a>
-      <a class="acard cand reveal" href="#candidates">
-        <div class="pic"><img src="./images/04-candidates-hero.jpg" alt="" style="object-position:90% 35%" loading="lazy"></div><span class="tag"><svg aria-hidden="true" focusable="false" class="lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg> Für Bewerber</span>
+      <a class="acard cand" href="#candidates">
+        <div class="pic"><img src="./images/04-candidates-hero.jpg" alt="" style="object-position:90% 35%"></div><span class="tag"><svg aria-hidden="true" focusable="false" class="lucide lucide-graduation-cap" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></svg> Für Bewerber</span>
         <div class="in">
           <h3>Dein neues Leben in Deutschland beginnt hier.</h3>
           <ul>
@@ -1289,10 +1287,6 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-set-
   body.addEventListener('click',function(e){if(e.target.closest('a'))close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!chat.hidden)close();});
 })();
-(function(){var cs=document.querySelectorAll('.acard');
-  if(!('IntersectionObserver' in window)){cs.forEach(function(c){c.classList.add('show');});return;}
-  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');o.unobserve(e.target);}});},{threshold:.45});
-  cs.forEach(function(c){o.observe(c);});})();
 (function(){
   var root=document.querySelector('.page[data-page="portal"]');if(!root)return;
   function $(s){return root.querySelector(s);}function $$(s){return Array.prototype.slice.call(root.querySelectorAll(s));}
