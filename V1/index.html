@@ -201,7 +201,8 @@ img{max-width:100%;display:block}
 .thanks{color:var(--teal);font-weight:600}
 .contact-list{display:grid;gap:14px;margin-top:32px;color:#E2E8F0}
 .contact-list span{display:flex;gap:12px;align-items:center}
-.contact-list svg{color:var(--teal-l)}
+.contact-list svg{color:var(--teal-l);flex:none}
+.contact-list a{color:inherit;text-underline-offset:.18em;overflow-wrap:anywhere}
 
 /* page hero (sub pages) */
 .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:56px}
@@ -880,9 +881,8 @@ footer .wm b{color:#fff}footer .wm i{color:var(--teal-l)}
       <h2 class="h2">Sagen Sie uns, wen Sie suchen.</h2>
       <p class="lead" style="color:#CBD5E1">Antwort innerhalb eines Werktags.</p>
       <div class="contact-list">
-        <span><svg aria-hidden="true" focusable="false" class="lucide lucide-phone" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg> [Telefonnummer]</span>
-        <span><svg aria-hidden="true" focusable="false" class="lucide lucide-mail" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg> [E-Mail-Adresse]</span>
-        <span><svg aria-hidden="true" focusable="false" class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg> [Straße, PLZ Ort]</span>
+        <span><svg aria-hidden="true" focusable="false" class="lucide lucide-mail" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg> <a href="mailto:momos-trend@mail.de">momos-trend@mail.de</a></span>
+        <span><svg aria-hidden="true" focusable="false" class="lucide lucide-map-pin" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" ><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg> Schnieglinger Str. 276, 90427 Nürnberg</span>
       </div>
     </div>
     <form class="form-card lead-form reveal" name="unternehmen-anfrage" method="POST" data-netlify="true" netlify-honeypot="bot-field">
