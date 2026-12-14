@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const key = 'aktivtalent-privacy-v1', portalKey = 'fp-portal';
+  const key = 'aktivtalent-privacy-v1', portalKey = 'aktivtalent-v1-portal';
   const sixMonths = 180 * 86400000;
   const read = (name) => { try { return localStorage.getItem(name); } catch { return null; } };
   const remove = (name) => { try { localStorage.removeItem(name); } catch {} };
